@@ -1,6 +1,6 @@
 # ShadowTrace
 
-![합성 데이터로 촬영한 ShadowTrace Progress Graph](docs/assets/progress-graph.png)
+![ShadowTrace Progress Graph](docs/assets/progress-graph.png)
 
 Kali에서 진행한 조사 활동을 수집하고, 명령·대상·증거를 그래프로 연결하는 로컬 패시브 트래킹 앱입니다. 기존 터미널에서 작업한 기록과 앱에서 실행한 작업을 한 프로젝트에서 살펴볼 수 있습니다.
 
